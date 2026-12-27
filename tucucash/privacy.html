@@ -32,7 +32,7 @@ ol.toc{background:var(--bg);border-radius:12px;padding:12px 12px 12px 34px}
 <nav><a href="../index.html">tucutucuapps</a> &rsaquo; TucuCash &middot; <a href="delete-data.html">Delete data</a> &middot; <a href="privacidad.html" hreflang="es">Español</a></nav>
 <article>
 <h1>TucuCash Privacy Policy and Terms of Use</h1>
-<p class="meta">Version 1.0 · Effective December 5, 2026</p>
+<p class="meta">Version 1.1 · Effective December 26, 2026</p>
 <ol class="toc">
 <li><a href="#privacy">Privacy Policy</a></li>
 <li><a href="#terms">Terms of Use</a></li>
@@ -47,7 +47,7 @@ ol.toc{background:var(--bg);border-radius:12px;padding:12px 12px 12px 34px}
 <ul>
 <li>You can use the whole app <strong>without an account</strong>. Your financial data is then stored <strong>only on your phone</strong>, encrypted.</li>
 <li>If you choose to <strong>sign in with Google</strong>, a copy of your data is stored in the cloud (Google Firebase) to back it up and use it on another phone.</li>
-<li>The app shows <strong>Google AdMob banners</strong>. Before loading any ad we ask for your consent where the law requires it.</li>
+<li>The app shows <strong>Google AdMob ads</strong>. Before loading any ad we ask for your consent where the law requires it.</li>
 <li>We don't sell your data. We use no analytics, crash reporting or tracking tools.</li>
 <li>TucuCash <strong>does not connect to your bank</strong>, move money or lend money: everything you see is entered by you.</li>
 </ul>
@@ -57,7 +57,7 @@ ol.toc{background:var(--bg);border-radius:12px;padding:12px 12px 12px 34px}
 <ul>
 <li>Accounts (name, type, currency, opening balance, color and icon; rates and term deposit details if you use them).</li>
 <li>Transactions and transfers (amount, currency, category, account, date, comment and tags).</li>
-<li>Salary and other recurring income, fixed expenses, reserves and reminders.</li>
+<li>Salary and other recurring income, fixed expenses, reserves and reminders (for payments and for logging).</li>
 <li>Credit cards, installment purchases, loans and their payments.</li>
 <li>Goals, contributions and withdrawals.</li>
 <li>Categories, exchange rates and your preferences (main currency, theme, language, hide balances, lock, notifications, sound).</li>
@@ -73,7 +73,7 @@ ol.toc{background:var(--bg);border-radius:12px;padding:12px 12px 12px 34px}
 <p>If you choose "Continue with Google", we first show you what is uploaded and why. Continuing means you authorize it. The app uses <strong>Google Sign-In</strong>, <strong>Firebase Authentication</strong> and <strong>Cloud Firestore</strong> (Google services) and stores:</p>
 <ul>
 <li>What Google shares when you sign in: your account identifier, name and email. The app only asks for your basic profile and email; it <strong>never</strong> asks for access to Gmail, Drive or Calendar, and never stores passwords. Google and Firebase also keep your Google profile photo, which the app does not use.</li>
-<li>A copy of your financial data from section 1.3 and some preferences (main currency, hide balances and dismissed tips), and a random per-install identifier that does not identify your phone. The PIN and lock settings are <strong>never</strong> uploaded.</li>
+<li>A copy of your financial data from section 1.3 and some preferences (main currency, hide balances, Home chart period, dismissed tips and your logging reminders: time and days), and a random per-install identifier that does not identify your phone. The PIN and lock settings are <strong>never</strong> uploaded.</li>
 </ul>
 <p><strong>Why:</strong> to back up your data and keep it in sync across your phones. It is not used for advertising and is not sold.</p>
 <p><strong>Where:</strong> on Google servers in <strong>São Paulo, Brazil</strong> (Firestore, region southamerica-east1); Firebase Authentication may process data in other countries. This is an <strong>international data transfer</strong> to Google, acting as the controller's service provider, under its <a href="https://policies.google.com/privacy">privacy policy</a> and the <a href="https://firebase.google.com/support/privacy">Firebase privacy terms</a>.</p>
@@ -84,19 +84,20 @@ ol.toc{background:var(--bg);border-radius:12px;padding:12px 12px 12px 34px}
 <p>To convert currencies, the app downloads public rates from <strong>ExchangeRate-API</strong> (open.er-api.com), <strong>currency-api</strong> (via jsDelivr) and, as a last fallback for the US dollar, the <strong>official Colombian TRM</strong> at datos.gov.co. These are fixed requests that <strong>carry none of your data</strong> (no amounts, accounts or identifiers); like any website, those servers see your connection's IP address.</p>
 
 <h3>1.6 Advertising (Google AdMob) and consent</h3>
-<p>TucuCash is free and funded by <strong>Google AdMob</strong> banners on the main screens. They never appear on forms or the lock screen, or cover your balances. To show them, Google may collect and use, depending on your consent and region:</p>
+<p>TucuCash is free and funded by <strong>Google AdMob</strong> ads: a banner on Home, Transactions, Reports and Settings, and a card labeled “Ad” at the end of the Goals list. They never appear on forms or the lock screen, or cover your balances. To show them, Google may collect and use, depending on your consent and region:</p>
 <ul>
 <li>Your device's <strong>advertising ID</strong>.</li>
 <li>Device and app data (model, Android version, language, app version).</li>
 <li>Your IP address (from which an approximate location is inferred) and ad interaction data.</li>
 </ul>
 <p>This data is used to show ads, measure them and prevent fraud. <strong>Your financial data is never shared with AdMob.</strong></p>
-<p>Consent is requested with Google's form (<strong>UMP</strong>) before any ad loads. If you don't give it where the law requires (for example, in the European Economic Area or the UK), <strong>non-personalized</strong> ads are shown. You can change your choice at any time in <strong>Settings › Privacy options</strong>, and reset or turn off the advertising ID in Android settings.</p>
+<p>Consent is requested with Google's form (<strong>UMP</strong>) before any ad loads. If you don't give it where the law requires (for example, in the European Economic Area or the UK), <strong>non-personalized</strong> ads or no ads are shown. Where Google offers this choice, you can change it at any time in <strong>Settings › Privacy options</strong>; in other countries that option does not appear. In any country you can reset or turn off the advertising ID in Android settings.</p>
 <p>More information: <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps that use its services</a>.</p>
 
 <h3>1.7 Reminders and permissions</h3>
 <ul>
-<li><strong>Notifications:</strong> payment reminders are local notifications scheduled on your phone; their text (payment name, amount and account) never leaves the phone. The app asks for the permission when you turn on your first reminder, and you can turn them off by type in the app or remove the permission in Android.</li>
+<li><strong>Widget:</strong> the home screen widget only has the “Expense” and “Income” buttons; it shows no balances or other data of yours.</li>
+<li><strong>Notifications:</strong> payment and logging reminders are local notifications scheduled on your phone; their text (payment name, amount and account) never leaves the phone. The app asks for the permission when you turn on your first reminder, and you can turn them off by type in the app or remove the permission in Android.</li>
 <li><strong>Fingerprint or face:</strong> only if you turn on the lock.</li>
 <li><strong>Internet:</strong> for ads, exchange rates and, if you sign in with Google, the cloud.</li>
 </ul>

@@ -32,7 +32,7 @@ ol.toc{background:var(--bg);border-radius:12px;padding:12px 12px 12px 34px}
 <nav><a href="../index.html">tucutucuapps</a> &rsaquo; TucuCash &middot; <a href="borrar-datos.html">Borrar datos</a> &middot; <a href="privacy.html" hreflang="en">English</a></nav>
 <article>
 <h1>Política de privacidad y términos de uso de TucuCash</h1>
-<p class="meta">Versión 1.0 · Vigente desde el 5 de diciembre de 2026</p>
+<p class="meta">Versión 1.1 · Vigente desde el 26 de diciembre de 2026</p>
 <ol class="toc">
 <li><a href="#privacidad">Política de privacidad</a></li>
 <li><a href="#terminos">Términos de uso</a></li>
@@ -47,7 +47,7 @@ ol.toc{background:var(--bg);border-radius:12px;padding:12px 12px 12px 34px}
 <ul>
 <li>Puedes usar toda la app <strong>sin crear una cuenta</strong>. En ese caso tus datos financieros se guardan <strong>solo en tu celular</strong>, cifrados.</li>
 <li>Si decides <strong>entrar con Google</strong>, se guarda una copia de tus datos en la nube (Firebase, de Google) para respaldarlos y usarlos en otro celular.</li>
-<li>La app muestra <strong>banners de Google AdMob</strong>. Antes de cargar cualquier anuncio te pedimos tu consentimiento donde la ley lo exige.</li>
+<li>La app muestra <strong>anuncios de Google AdMob</strong>. Antes de cargar cualquier anuncio te pedimos tu consentimiento donde la ley lo exige.</li>
 <li>No vendemos tus datos. No usamos herramientas de analítica, de reporte de fallos ni de rastreo.</li>
 <li>TucuCash <strong>no se conecta con tu banco</strong>, no mueve dinero ni presta dinero: todo lo que ves lo registras tú.</li>
 </ul>
@@ -57,7 +57,7 @@ ol.toc{background:var(--bg);border-radius:12px;padding:12px 12px 12px 34px}
 <ul>
 <li>Cuentas (nombre, tipo, moneda, saldo inicial, color e ícono; tasas y datos de CDT si los usas).</li>
 <li>Movimientos y transferencias (monto, moneda, categoría, cuenta, fecha, comentario y etiquetas).</li>
-<li>Salario y otros ingresos recurrentes, gastos fijos, reservas y recordatorios.</li>
+<li>Salario y otros ingresos recurrentes, gastos fijos, reservas y recordatorios (de pagos y para anotar).</li>
 <li>Tarjetas de crédito, compras a cuotas, créditos y sus pagos.</li>
 <li>Metas, aportes y retiros.</li>
 <li>Categorías, tasas de cambio y tus preferencias (moneda principal, tema, idioma, ocultar saldos, bloqueo, notificaciones, sonido).</li>
@@ -73,7 +73,7 @@ ol.toc{background:var(--bg);border-radius:12px;padding:12px 12px 12px 34px}
 <p>Si eliges «Continuar con Google», antes te mostramos qué se sube y para qué. Continuar equivale a tu autorización. La app usa <strong>Google Sign-In</strong>, <strong>Firebase Authentication</strong> y <strong>Cloud Firestore</strong> (servicios de Google) y guarda:</p>
 <ul>
 <li>Lo que Google comparte al entrar: el identificador de tu cuenta, tu nombre y tu correo. La app solo pide tu perfil básico y tu correo; <strong>nunca</strong> pide acceso a Gmail, Drive ni Calendar, ni guarda contraseñas. Google y Firebase guardan además la foto de tu perfil de Google, que la app no usa.</li>
-<li>Una copia de tus datos financieros de la sección 1.3 y de algunas preferencias (moneda principal, ocultar saldos y consejos ocultos), y un identificador aleatorio por instalación que no identifica tu celular. El PIN y el bloqueo <strong>nunca</strong> se suben.</li>
+<li>Una copia de tus datos financieros de la sección 1.3 y de algunas preferencias (moneda principal, ocultar saldos, periodo del gráfico de Inicio, consejos ocultos y tus recordatorios para anotar: hora y días), y un identificador aleatorio por instalación que no identifica tu celular. El PIN y el bloqueo <strong>nunca</strong> se suben.</li>
 </ul>
 <p><strong>Para qué:</strong> respaldar tus datos y mantenerlos al día entre tus celulares. No se usan para publicidad ni se venden.</p>
 <p><strong>Dónde:</strong> en servidores de Google en <strong>São Paulo, Brasil</strong> (Firestore, región southamerica-east1); Firebase Authentication puede procesar datos en otros países. Esto es una <strong>transferencia internacional de datos</strong> a Google, que actúa como proveedor del responsable, según su <a href="https://policies.google.com/privacy">política de privacidad</a> y los <a href="https://firebase.google.com/support/privacy">términos de privacidad de Firebase</a>.</p>
@@ -84,19 +84,20 @@ ol.toc{background:var(--bg);border-radius:12px;padding:12px 12px 12px 34px}
 <p>Para convertir monedas, la app descarga tasas públicas de <strong>ExchangeRate-API</strong> (open.er-api.com), de <strong>currency-api</strong> (a través de jsDelivr) y, como último respaldo para el dólar, de la <strong>TRM oficial</strong> en datos.gov.co. Son consultas fijas que <strong>no llevan ningún dato tuyo</strong> (ni montos, ni cuentas, ni identificadores); como cualquier sitio web, esos servidores ven la dirección IP de tu conexión.</p>
 
 <h3>1.6 Publicidad (Google AdMob) y consentimiento</h3>
-<p>TucuCash es gratuita y se financia con banners de <strong>Google AdMob</strong> en las pantallas principales. Nunca aparecen en formularios, en el bloqueo ni tapando tus saldos. Para mostrarlos, Google puede recopilar y usar, según tu consentimiento y tu región:</p>
+<p>TucuCash es gratuita y se financia con anuncios de <strong>Google AdMob</strong>: un banner en Inicio, Movimientos, Reportes y Ajustes, y una tarjeta marcada como «Anuncio» al final de la lista de Metas. Nunca aparecen en formularios, en el bloqueo ni tapando tus saldos. Para mostrarlos, Google puede recopilar y usar, según tu consentimiento y tu región:</p>
 <ul>
 <li>El <strong>identificador de publicidad</strong> de tu dispositivo.</li>
 <li>Datos del dispositivo y de la app (modelo, versión de Android, idioma, versión de la app).</li>
 <li>La dirección IP (de la que se deduce una ubicación aproximada) y datos de interacción con los anuncios.</li>
 </ul>
 <p>Estos datos se usan para mostrar anuncios, medir su rendimiento y prevenir fraude. <strong>Tus datos financieros nunca se comparten con AdMob.</strong></p>
-<p>El consentimiento se pide con el formulario de Google (<strong>UMP</strong>) antes de cargar cualquier anuncio. Si no lo das donde la ley lo exige (por ejemplo, en el Espacio Económico Europeo o el Reino Unido), se muestran anuncios <strong>no personalizados</strong>. Puedes cambiar tu decisión cuando quieras en <strong>Ajustes › Opciones de privacidad</strong>, y restablecer o desactivar el identificador de publicidad en los ajustes de Android.</p>
+<p>El consentimiento se pide con el formulario de Google (<strong>UMP</strong>) antes de cargar cualquier anuncio. Si no lo das donde la ley lo exige (por ejemplo, en el Espacio Económico Europeo o el Reino Unido), se muestran anuncios <strong>no personalizados</strong> o no se muestra ninguno. Donde Google ofrece esa elección, puedes cambiarla cuando quieras en <strong>Ajustes › Opciones de privacidad</strong>; en los demás países esa opción no aparece. En cualquier país puedes restablecer o desactivar el identificador de publicidad en los ajustes de Android.</p>
 <p>Más información: <a href="https://policies.google.com/technologies/partner-sites">cómo usa Google los datos de las apps que usan sus servicios</a>.</p>
 
 <h3>1.7 Recordatorios y permisos</h3>
 <ul>
-<li><strong>Notificaciones:</strong> los recordatorios de pagos son avisos locales programados en tu celular; su texto (nombre, monto y cuenta del pago) no sale del celular. La app pide el permiso cuando activas el primer recordatorio, y puedes apagarlos por tipo en la app o quitar el permiso en Android.</li>
+<li><strong>Widget:</strong> el widget de la pantalla de inicio solo tiene los botones «Gasto» e «Ingreso»; no muestra saldos ni otros datos tuyos.</li>
+<li><strong>Notificaciones:</strong> los recordatorios de pagos y para anotar son avisos locales programados en tu celular; su texto (nombre, monto y cuenta del pago) no sale del celular. La app pide el permiso cuando activas el primer recordatorio, y puedes apagarlos por tipo en la app o quitar el permiso en Android.</li>
 <li><strong>Huella o rostro:</strong> solo si activas el bloqueo.</li>
 <li><strong>Internet:</strong> para anuncios, tasas de cambio y, si entras con Google, la nube.</li>
 </ul>
